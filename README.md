@@ -1,6 +1,6 @@
 👋 Hello, I'm Eric Hervinn (Software Engineer)
 
-I am a backend developer currently enrolled in ALX's Backend Development program. I build innovative web applications and data-driven solutions with Django (Python), machine learning, and database management. My mission is to leverage technology to improve healthcare, politics, and education across Africa.
+I am a backend developer c. I build innovative web applications and  solutions with Java (spring-boot), machine learning, and database management. My mission is to leverage technology to improve healthcare, politics, and education across Africa.
 
 🙋‍♂️ Why I Became a Software Engineer
 
@@ -8,7 +8,7 @@ I discovered my passion for technology early on when I built my first website in
 
 💙 My Passions
 
-💻 Web Development (Django): Crafting scalable, secure backends and RESTful APIs with Django and Python.
+💻 Web Development (spring-boot): Crafting scalable, secure backends and RESTful APIs with java spring-boot.
 🤖 Machine Learning: Developing predictive models and analytics tools to tackle complex challenges.
 🗄 Database Management: Designing efficient SQL and NoSQL databases and optimizing data storage and retrieval.
 
@@ -19,15 +19,11 @@ My mission is to use software to create a positive impact in Africa. I envision:
 🏥 Improved Healthcare: Developing applications and analytics tools to enhance healthcare delivery and data management.
 🎓 Accessible Education: Creating e-learning platforms and tools to expand quality education to remote communities.
 
-✨ Featured Projects
 
-🗳️ Election Polling Platform (In Progress): A secure voting system prototype for transparent elections.
-🏥 Health Data Dashboard (Planning): A machine-learning-powered analytics platform for public health.
-🎓 E-Learning Portal (Coming Soon): A web app to connect students and tutors, enhancing remote education.
 🔧 Skills & Tools
 
 Languages:French (Native/excellent), English (Excellent)
-Frameworks: Django, Springboot.
+Frameworks:  Springboot.
 Databases: Mysql,Sql.
 
 
