@@ -1,6 +1,6 @@
 👋 Hello, I'm Eric Hervinn (Software Engineer)
 
-I am a backend developer c. I build innovative web applications and  solutions with Java (spring-boot), machine learning, and database management. My mission is to leverage technology to improve healthcare, politics, and education across Africa.
+I am a backend developer . I build innovative web applications and  solutions with Java (spring-boot), machine learning, and database management. My mission is to leverage technology to improve healthcare, politics, and education across Africa.
 
 🙋‍♂️ Why I Became a Software Engineer
 
